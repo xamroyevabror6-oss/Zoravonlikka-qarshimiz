@@ -504,7 +504,7 @@
         <span class="pill">Xamroyev Abror • Dasturchi loyihasi</span>
       </div>
       <nav>
-        <button class="nav-btn active" onclick="showPanel('panel-test', this)">Interaktiv test (30 savol)</button>
+        <button class="nav-btn active" onclick="showPanel('panel-test', this)">Interaktiv test (15 savol)</button>
         <button class="nav-btn" onclick="showPanel('panel-lit', this)">Adabiyot va ma’naviyat</button>
         <button class="nav-btn" onclick="showPanel('panel-impact', this)">Bolalar va ustozlarga foydasi</button>
         <button class="nav-btn" onclick="showPanel('panel-career', this)">Dasturchi kasbi</button>
@@ -521,20 +521,20 @@
           <div>
             <h1>Biz zo‘ravonlikka qarshimiz!</h1>
             <p>
-              Maktabning barcha o‘quvchilari uchun mo‘ljallangan interaktiv sinov platformasi.
-              Har bir foydalanuvchi kirganda 40 ta savollar bazasidan <strong>30 ta tasodifiy savol</strong> tanlanadi
+              Har bir o‘quvchi va har bir kompyuter uchun alohida tuziladigan interaktiv sinov.
+              <strong>50 ta</strong> savollar bazasidan har safar <strong>15 ta tasodifiy savol</strong> tanlanadi
               va <strong>10:00 daqiqalik</strong> taymer bilan ishlanadi.
             </p>
-            <button class="btn" onclick="startSession()">Testni boshlash (30 savol • 10 daqiqa)</button>
+            <button class="btn" onclick="startSession()">Testni boshlash (15 savol • 10 daqiqa)</button>
           </div>
           <div class="hero-stats">
             <div class="stat-row">
               <span class="stat-label">Umumiy savollar bazasi</span>
-              <span class="stat-val">40 ta savol</span>
+              <span class="stat-val">50 ta savol</span>
             </div>
             <div class="stat-row">
-              <span class="stat-label">Har bir foydalanuvchiga</span>
-              <span class="stat-val">30 ta tasodifiy savol</span>
+              <span class="stat-label">Har bir urinishda</span>
+              <span class="stat-val">15 ta tasodifiy savol</span>
             </div>
             <div class="stat-row">
               <span class="stat-label">Ajratilgan vaqt</span>
@@ -550,7 +550,7 @@
 
       <div class="card" id="quiz-box" style="display:none;">
         <div class="progress-header">
-          <span id="q-counter">1 / 30-savol</span>
+          <span id="q-counter">1 / 15-savol</span>
           <span class="timer-badge" id="timer-display">⏱️ 10:00</span>
         </div>
         <div class="progress-track">
@@ -567,7 +567,7 @@
           </div>
           <div class="nav-step-group">
             <button class="btn btn-secondary" onclick="showSummary(false)">Natijani ko‘rish</button>
-            <button class="btn btn-secondary" onclick="startSession()">Yangi savollar</button>
+            <button class="btn btn-secondary" onclick="startSession()">Yangi 15 savol</button>
           </div>
         </div>
       </div>
@@ -599,7 +599,7 @@
         </div>
 
         <div class="card-actions">
-          <button class="btn" onclick="startSession()">Yangi 30 ta savol bilan qayta ishlash</button>
+          <button class="btn" onclick="startSession()">Yangi 15 ta savol bilan qayta ishlash</button>
           <button class="btn btn-secondary" onclick="showPanel('panel-lit', document.querySelectorAll('.nav-btn')[1])">Adabiyot bo‘limini ko‘rish</button>
         </div>
       </div>
@@ -682,9 +682,9 @@
           <h3>Bolalar uchun yaxshi tomonlari</h3>
           <ul class="styled-list">
             <li><strong>Huquqiy va axloqiy ongni oshiradi:</strong> qaysi harakat hazil emas, balki ruhiy, jismoniy yoki raqamli zo‘ravonlik ekanini aniq tushuntiradi.</li>
-            <li><strong>Vaqt bilan ishlash ko‘nikmasi:</strong> 10 daqiqalik taymer ostida 30 ta savolga diqqatni jamlab javob berishni o‘rgatadi.</li>
+            <li><strong>Vaqt bilan ishlash ko‘nikmasi:</strong> 10 daqiqalik taymer ostida 15 ta savolga diqqatni jamlab javob berishni o‘rgatadi.</li>
             <li><strong>Adabiyot bilan bog‘liqlik:</strong> buyuk adiblarimizning hikmatlari orqali mehr-oqibat va hurmat qadriyatlarini mustahkamlaydi.</li>
-            <li><strong>Har bir o‘quvchiga alohida variant:</strong> 40 ta savoldan 30 tasi tasodifiy tanlangani uchun hamma mustaqil o‘ylab ishlaydi.</li>
+            <li><strong>Har bir o‘quvchiga alohida variant:</strong> 50 ta savoldan 15 tasi tasodifiy tanlangani uchun hamma mustaqil o‘ylab ishlaydi.</li>
           </ul>
         </div>
 
@@ -1141,24 +1141,173 @@
           { text: "Faqat uyda himoyalanadi", level: "mid", tip: "Bola uyda ham, maktabda ham, internetda ham qonun himoyasidadir." },
           { text: "Qonunda bunday norma yo‘q", level: "bad", tip: "Bolalarni zo‘ravonlikning barcha shakllaridan himoya qilish to‘g‘risida maxsus qonun va kafolatlar mavjud." }
         ]
+      },
+      {
+        category: "Adabiyot va odob (Muqimiy / Zavqiy hikmatlari)",
+        q: "Adabiy merosimizdagi odob-axloq pandnomalariga ko‘ra, suhbatda qanday so‘z ishlatish eng to‘g‘ri?",
+        options: [
+          { text: "Muloyim, o‘rinli, rostgo‘y va boshqaning qadrini kamsitmaydigan so‘z", level: "good", tip: "To‘g‘ri! Shirin va adolatli so‘z do‘stlikni mustahkamlaydi, g‘azabni so‘ndiradi." },
+          { text: "Boshqalarni qo‘rqitib, baland ovozda buyruq beradigan so‘z", level: "bad", tip: "Qo‘pol va buyruqboz so‘z munosabatni buzadi va ruhiy bosim tug‘diradi." },
+          { text: "Faqat o‘z manfaati uchun aytiladigan yolg‘on gap", level: "mid", tip: "Yolg‘on va ikkiyuzlamachilik ishonchni yo‘qotadi." }
+        ]
+      },
+      {
+        category: "Adabiyot va ma’rifat (Cho‘lpon / Fitrat g‘oyalari)",
+        q: "Jadid adabiyoti namoyandalari yoshlarni qanday sifatlarga da’vat etganlar?",
+        options: [
+          { text: "Ilmli, ma’rifatli, vatanparvar, adolatli va xalqqa foyda keltiruvchi shaxs bo‘lishga", level: "good", tip: "A’lo! Ma’rifat va ilm zo‘ravonlik hamda jaholatning eng kuchli davo yo‘lidir." },
+          { text: "Faqat o‘z g‘azabiga bo‘ysunishga", level: "bad", tip: "Ma’rifat insonga o‘zini boshqarish va boshqalarni hurmat qilishni o‘rgatadi." },
+          { text: "Jamiyatdagi muammolarga butkul befarq qolishga", level: "mid", tip: "Ongli fuqaro atrofdagi adolatsizlik va zo‘ravonlikka befarq qolmaydi." }
+        ]
+      },
+      {
+        category: "Maktab koridorida xavfsizlik",
+        q: "Maktab yo‘lagida yugurib ketayotib, tasodifan bir o‘quvchini turtib yubordingiz va u yiqildi. Nima qilasiz?",
+        options: [
+          { text: "Darhol yoniga borib holini so‘rayman, turishiga yordam beraman va kechirim so‘rayman", level: "good", tip: "Zo‘r! Tasodifiy xatodan keyin yordam berish va kechirim so‘rash o‘zaro hurmatni saqlab qoladi." },
+          { text: "Hech narsa ko‘rmagandek qochib ketaman", level: "mid", tip: "Yordam bermay ketish befarqlik va mas’uliyatsizlikdir." },
+          { text: "“Ko‘zingga qaramaysanmi” deb uni ayblayman", level: "bad", tip: "O‘z aybini boshqaga ag‘darish nizoni keltirib chiqaradi." }
+        ]
+      },
+      {
+        category: "Dars paytida bosim",
+        q: "Sinfdoshlaringizdan biri darsda javob bermasang, “seni darsdan keyin ko‘ramiz” deb qo‘rqitsa, bu qanday holat?",
+        options: [
+          { text: "Qo‘rqitish va bosim o‘tkazish — bu haqida darhol o‘qituvchi yoki sinf rahbariga xabar berish kerak", level: "good", tip: "To‘g‘ri! Tahdid va qo‘rqitish ruhiy zo‘ravonlikdir, uni yashirmasdan kattalarga aytish kerak." },
+          { text: "Qo‘rqib, darsda yomon javob beraman", level: "mid", tip: "Agar kimdir sizga tahdid qilsa, albatta ustozingizga ayting — siz yolg‘iz emassiz." },
+          { text: "Unga darsdan keyin mushtlashishga va’da beraman", level: "bad", tip: "Janjalga rozi bo‘lish xavfli — kattalar yordamida vaziyatni to‘g‘ri hal qiling." }
+        ]
+      },
+      {
+        category: "Ijtimoiy tarmoqda soxta akkaunt",
+        q: "Kimdir sizning ismingiz va rasmingiz bilan soxta (feyk) sahifa ochib, boshqalarga noo‘rin xabarlar yozsa, nima qilasiz?",
+        options: [
+          { text: "Ota-onam va ustozimga aytaman, sahifani shikoyat (report) qilaman va tanishlarimni ogohlantiraman", level: "good", tip: "A’lo! Soxta sahifani o‘z vaqtida fosh etish va kattalarga xabar berish obro‘ va xavfsizlikni himoya qiladi." },
+          { text: "Hech narsa qilmayman, o‘zi yo‘qolib ketadi", level: "mid", tip: "Soxta akkaunt uzoq vaqt zarar yetkazishi mumkin, darhol chora ko‘rgan ma’qul." },
+          { text: "Men ham boshqaning nomidan soxta sahifa ochaman", level: "bad", tip: "Qonunga xilof harakat bilan javob berish noto‘g‘ri." }
+        ]
+      },
+      {
+        category: "O‘quv qurollari va moddiy boylik",
+        q: "Sinfdoshingizning daftarini yoki kitobini ataylab yirtish yoki chizib tashlash zo‘ravonlik hisoblanadimi?",
+        options: [
+          { text: "Ha, birovning mulkiga qasddan zarar yetkazish va xafa qilish — kamsitish va zo‘ravonlikning bir shakli", level: "good", tip: "To‘g‘ri! O‘zgalarning mehnatini va buyumlarini hurmat qilish madaniyat belgisidir." },
+          { text: "Faqat qalam bilan chizilsa zarar emas", level: "mid", tip: "Birovning buyumiga ruxsatsiz zarar yetkazish har doim noto‘g‘ri." },
+          { text: "Ha, agar u xafa bo‘lsa kulgili bo‘ladi", level: "bad", tip: "Birovni xafa qilish maqsadida qilingan harakat hech qachon to‘g‘ri emas." }
+        ]
+      },
+      {
+        category: "Qiyin vaziyatda birdamlik",
+        q: "Maktab safida yoki tadbirida bir o‘quvchi kiyimi yoki ko‘rinishi sabab kamsitilsa, eng munosib harakat qaysi?",
+        options: [
+          { text: "Kamsitishni to‘xtatishga chaqiraman, o‘sha o‘quvchi yonida turaman va kattalarga bildiraman", level: "good", tip: "Barakalla! Kamsitilgan insonni yolg‘iz qoldirmaslik haqiqiy mardlik va do‘stlikdir." },
+          { text: "Men ham kulib qo‘yaman", level: "bad", tip: "Kamsitishga qo‘shilish boshqa insonning qadrini yerga uradi." },
+          { text: "Menga nima, o‘zimning ishim bor deyman", level: "mid", tip: "Adolatsizlikka qarshi bir og‘iz ijobiy so‘z ham muhitni o‘zgartirishi mumkin." }
+        ]
+      },
+      {
+        category: "Tanqid va fikr bildirish",
+        q: "Sinfdoshingizning loyihasi yoki fikri siznikidan farq qilsa, uni qanday muhokama qilish kerak?",
+        options: [
+          { text: "Shaxsini kamsitmasdan, faqat fikr yuzasidan odob bilan mulohaza bildiraman", level: "good", tip: "To‘g‘ri! Fikrni muhokama qilish boshqa — insonni kamsitish boshqa. Odob bilan aytilgan fikr qabul qilinadi." },
+          { text: "“Bu ahmoqona fikr” deb masxara qilaman", level: "bad", tip: "Masxara qilish odamlarni gapirishdan qo‘rqitadi va jamoa muhitini buzadi." },
+          { text: "Butun sinf oldida ovozini o‘chirib qo‘yaman", level: "bad", tip: "Bosim va qo‘pollik sog‘lom muhokamaga zid." }
+        ]
+      },
+      {
+        category: "Maktab hududida xavfsizlik",
+        q: "Maktab hovlisida yoki yo‘l chetida ikki o‘quvchi janjallashmoqchi bo‘layotganini ko‘rsangiz, nima qilasiz?",
+        options: [
+          { text: "Darhol ustoz yoki maktab xodimini chaqiraman va ularni tinchlantirishga yordam beraman", level: "good", tip: "A’lo! Janjalning oldini olish va kattalarga xabar berish jarohat va katta muammolarning oldini oladi." },
+          { text: "“Qani, qaysi biri yutar ekan” deb qarab turaman", level: "bad", tip: "Janjalni tomosha qilish va qizdirish zo‘ravonlikni kuchaytiradi." },
+          { text: "Uzoqdan qarab, keyin unutib yuboraman", level: "mid", tip: "O‘z vaqtida xabar berish kimningdir sog‘lig‘ini saqlab qolishi mumkin." }
+        ]
+      },
+      {
+        category: "Ishonch va sir saqlash",
+        q: "Agar sinfdoshingiz o‘ziga nisbatan bo‘layotgan zo‘ravonlik haqida sizga ishonib aytsa, nima qilasiz?",
+        options: [
+          { text: "Uni tinglayman, qo‘llab-quvvatlayman va uning xavfsizligi uchun sinf rahbari yoki psixologga birga murojaat qilishni taklif qilaman", level: "good", tip: "To‘ppa-to‘g‘ri! Ishonchli do‘st bo‘lish va xavfsiz yechim uchun kattalar yordamini ulash — eng to‘g‘ri yo‘l." },
+          { text: "Bu sirni boshqa sinfdoshlarga gapirib yuraman", level: "bad", tip: "Birovning dardini g‘iybatga aylantirish unga yanada ko‘proq zarar yetkazadi." },
+          { text: "“O‘zing eplagin” deb e’tibor bermayman", level: "mid", tip: "Yolg‘iz qolgan insonga do‘stona yordam va to‘g‘ri yo‘nalish juda zarur." }
+        ]
       }
     ];
 
-    const SESSION_LENGTH = 30;
+    const SESSION_LENGTH = 15;
     const TOTAL_SECONDS = 10 * 60;
+    const HISTORY_KEY = "abr_zoravonlik_seen_ids_v1";
+
     let activeQuestions = [];
     let selectedAnswers = [];
     let currentIndex = 0;
     let remainingSeconds = TOTAL_SECONDS;
     let timerInterval = null;
 
+    function randomInt(maxExclusive) {
+      if (maxExclusive <= 0) return 0;
+      if (window.crypto && window.crypto.getRandomValues) {
+        const arr = new Uint32Array(1);
+        const limit = Math.floor(0x100000000 / maxExclusive) * maxExclusive;
+        let val = 0;
+        do {
+          window.crypto.getRandomValues(arr);
+          val = arr[0];
+        } while (val >= limit);
+        return val % maxExclusive;
+      }
+      return Math.floor(Math.random() * maxExclusive);
+    }
+
     function shuffleArray(arr) {
       const copy = [...arr];
       for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
+        const j = randomInt(i + 1);
         [copy[i], copy[j]] = [copy[j], copy[i]];
       }
       return copy;
+    }
+
+    function getSeenIndices() {
+      try {
+        const raw = localStorage.getItem(HISTORY_KEY);
+        if (!raw) return [];
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed.filter(n => Number.isInteger(n) && n >= 0 && n < questionBank.length) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveSeenIndices(seenSet) {
+      try {
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(Array.from(seenSet)));
+      } catch (e) {}
+    }
+
+    function pickUniqueQuestions(count) {
+      const total = questionBank.length;
+      const targetCount = Math.min(count, total);
+      let seen = getSeenIndices();
+
+      if (seen.length + targetCount > total) {
+        seen = [];
+      }
+
+      const seenSet = new Set(seen);
+      const unseenIndices = [];
+      for (let i = 0; i < total; i++) {
+        if (!seenSet.has(i)) unseenIndices.push(i);
+      }
+
+      const chosenIndices = shuffleArray(unseenIndices).slice(0, targetCount);
+      chosenIndices.forEach(idx => seenSet.add(idx));
+      saveSeenIndices(seenSet);
+
+      return chosenIndices.map(idx => ({
+        ...questionBank[idx],
+        options: shuffleArray(questionBank[idx].options)
+      }));
     }
 
     function formatTime(sec) {
@@ -1205,11 +1354,7 @@
     }
 
     function startSession() {
-      const count = Math.min(SESSION_LENGTH, questionBank.length);
-      activeQuestions = shuffleArray(questionBank).slice(0, count).map(item => ({
-        ...item,
-        options: shuffleArray(item.options)
-      }));
+      activeQuestions = pickUniqueQuestions(SESSION_LENGTH);
       selectedAnswers = new Array(activeQuestions.length).fill(null);
       currentIndex = 0;
 
@@ -1260,14 +1405,14 @@
             explainBox.style.display = 'block';
           }
         } else {
-          btn.onclick = () => handleAnswer(idx, opt);
+          btn.onclick = () => handleAnswer(idx);
         }
 
         optionsBox.appendChild(btn);
       });
     }
 
-    function handleAnswer(selectedIdx, opt) {
+    function handleAnswer(selectedIdx) {
       selectedAnswers[currentIndex] = selectedIdx;
       renderCurrentQuestion();
     }
