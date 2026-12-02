@@ -1,0 +1,1 @@
+# Zoravonlikka-qarshimiz
